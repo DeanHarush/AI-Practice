@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(pip install:*)",
+      "Bash(python server.py)",
+      "Bash(npm run:*)",
+      "Bash(curl:*)",
+      "Bash(where uvx:*)",
+      "Bash(uv:*)",
+      "Bash(uvx:*)",
+      "Bash(pip show:*)",
+      "Bash(python:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
